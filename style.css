@@ -1,0 +1,492 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Playfair Display", serif;
+}
+:root {
+  /* Arka Plan Rengi: Sıcak, doğal ve göz yormayan krem/kırık beyaz. */
+  --ana-arka-plan: #faf4ec;
+
+  /* Ana Başlıklar ve Vurgular: Asil, derin koyu mürdüm. Siyah yerine kullanılır. */
+  --ana-baslik-vurgu: #4d1e34;
+
+  /* Butonlar (CTA) ve İkonlar: Canlı ve enerji veren kayısı turuncusu. Harekete geçirici. */
+  --cta-buton-ikon: #e88f2a;
+
+  /* İkincil Vurgu / Destekleyici Renk: Sakinleştirici adaçayı yeşili. Doğallık teması. */
+  --ikincil-vurgu: #8da382;
+
+  /* İkincil Metinler ve Çizgiler: Hafif, kontrast oluşturan açık gri. */
+  --ikincil-metin-cizgi: #bdbdbd;
+
+  --white-color: #fff;
+  --dark-color: #252525;
+  --primary-color: #e88f2a;
+  --secondary-color: #4d1e34;
+  --light-pink-color: #fdd8df;
+  --medium-gray-color: #ccc;
+
+  /*font-size*/
+  --font-size-s: 0.9rem;
+  --font-size-n: 1rem;
+  --font-size-m: 1.12rem;
+  --font-size-l: 1.5rem;
+  --font-size-xl: 2rem;
+  --font-size-xxl: 2.3rem;
+  /*border-weight*/
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  /*border-radius*/
+  --border-radius: 8px;
+  --border-radius-m: 30px;
+  --border-radius-circle: 50%;
+}
+
+body {
+  background-color: var(--light-pink-color);
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/*header - navbar*/
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 90%;
+  padding: 1.3rem 10%;
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(50px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 700;
+}
+
+.logo {
+  font-size: var(--font-size-xl);
+  color: var(--ana-baslik-vurgu);
+  text-decoration: none;
+  font-weight: var(--font-weight-bold);
+}
+
+.navbar a {
+  font-size: var(--font-size-m);
+  color: var(--ana-baslik-vurgu);
+  text-decoration: none;
+  text-transform: capitalize;
+  font-weight: var(--font-weight-medium);
+  margin-right: 2.5rem;
+  position: relative;
+}
+
+.navbar a:hover {
+  color: #1a1417;
+}
+
+.navbar a::before {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: var(--ana-baslik-vurgu);
+  transition: all 0.5s;
+}
+
+.navbar a:hover::before {
+  width: 100%;
+}
+
+/* WAVE ANIMATION */
+
+/*First Section*/
+.container {
+  width: 100%;
+  height: 70dvh;
+  margin-top: 110px;
+  background-color: var(--light-pink-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cont-bottle-area {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  transition: all 0.5s ease;
+}
+.cont-bottle-area:hover {
+  width: 400px;
+  height: 400px;
+  transform-origin: center center;
+}
+
+.cont-bottle-area:hover .cont-fruit {
+  width: 200px;
+  rotate: -60deg;
+  transition: all .5s;
+  -webkit-filter: drop-shadow(15px -5px 10px #22222254);
+  filter: drop-shadow(15px -5px 20px #2222223f);
+}
+
+.cont-bottle-area:hover .cont-bottle {
+  width:350px;
+  transition: all 0.5s;
+}
+
+
+ .bottle-text {
+  position: absolute;
+  bottom: 100px;
+  text-align: center;
+  color: #4a2c2a;
+  opacity: 0;
+  z-index: 10258;
+  transform: translateY(50px);
+  transition: all 0.6s ease;
+}
+
+.cont-bottle-area:hover ~ .bottle-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bottle-text h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.bottle-text p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  color: #6a4e4c;
+} 
+
+.cont-bottle {
+  position: absolute;
+  width: 400px;
+  height: auto;
+  z-index: 100;
+  left: 50%;
+  top: 50%;
+  -webkit-filter: drop-shadow(17px -15px 9px #22222254);
+  filter: drop-shadow(17px -15px 9px #2222223f);
+  transform: translate(-50%, -50%);
+  transition: all 0.5s ease;
+
+}
+
+.cont-fruit {
+  position: absolute;
+  width: 190px;
+  height: auto;
+  -webkit-filter: drop-shadow(10px -5px 10px #22222254);
+  filter: drop-shadow(10px -5px 10px #2222223f);
+}
+#lemon {
+  bottom: -40px;
+  right: -80px;
+}
+#orange {
+  right: -5px;
+  top: -100px;
+}
+#mulbery {
+  left: -95px;
+  bottom: 40px;
+}
+/*waves*/
+.second-section {
+  position: relative;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  background-color: var(--light-pink-color);
+}
+.second-section .wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: url("images/wave-2.png");
+  background-size: 1000px 100px;
+}
+
+.second-section .wave.wave1 {
+  animation: animate 30s linear infinite;
+  z-index: 500;
+  opacity: 1;
+  animation-delay: 0s;
+  bottom: 0;
+}
+
+.second-section .wave.wave2 {
+  animation: animate2 15s linear infinite;
+  z-index: 499;
+  opacity: 0.5;
+  animation-delay: -5s;
+  bottom: 10px;
+}
+
+.second-section .wave.wave3 {
+  animation: animate 5s linear infinite;
+  z-index: 498;
+  opacity: 0.2;
+  animation-delay: -2s;
+  bottom: 15;
+}
+
+.second-section .wave.wave2 {
+  animation: animate2 8s linear infinite;
+  z-index: 497;
+  opacity: 0.7;
+  animation-delay: -5s;
+  bottom: 20px;
+}
+
+@keyframes animate {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 1000px;
+  }
+}
+
+@keyframes animate2 {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: -1000px;
+  }
+}
+/* 
+.flip-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  width: 100%;
+}
+
+.flip-card {
+  position: relative;
+  border-radius: 25px;
+  background-color: transparent;
+  width: 400px;
+  height: 400px;
+  border: 1px solid #f1f1f1;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+.flip-card-front {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  z-index: 5;
+  justify-content: center;
+  object-fit: cover;
+}
+.flip-card-back {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 25px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #4d1e34;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transform: scale(1.05);
+  object-fit: cover;
+}
+
+.gifs {
+  -webkit-filter: drop-shadow(17px -15px 9px #22222254);
+  filter: drop-shadow(17px -15px 9px #2222223f);
+  opacity: 1;
+  transition: all;
+  transition-duration: 0.4s;
+}
+#orange-bg {
+  background: url("images/orng-bg.png") no-repeat center center/cover;
+}
+#mulbery-bg {
+  background: url("images/mbr--bg.png") no-repeat center center/cover;
+}
+#lemon-bg {
+  background: url("images/lm-bg.png") no-repeat center center/cover;
+}
+
+.particle-canvas {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+}
+ */
+/* .flip-card-front:hover .flip-card-back {
+  z-index: 10000;
+} */
+
+/* .flip-card-front:hover {
+  filter: blur(10px);
+  transition: transform 0.8s ease;
+}
+ */
+/* .flip-card-back h1,
+.flip-card-back p {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.6s ease 0.2s, transform 0.6s ease 0.2s;
+} */
+
+/* Hover olduğunda içerikler de belirir */
+/* .flip-card:hover .flip-card-back h1,
+.flip-card:hover .flip-card-back p {
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+#orange-bg {
+  background: url("images/orng-bg.png") no-repeat center center/cover;
+}
+#mulbery-bg {
+  background: url("images/mbr--bg.png") no-repeat center center/cover;
+}
+#lemon-bg {
+  background: url("images/lm-bg.png") no-repeat center center/cover;
+}
+.cards {
+  background-color: var(--ana-arka-plan);
+  min-height: 100dvh;
+}
+.cards h1 {
+  text-align: center;
+  color: var(--ana-baslik-vurgu);
+  font-size: 40px;
+  padding-top: 60px;
+}
+
+.flip-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 60px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.flip-card {
+  position: relative;
+  flex: 0 1 420px;
+  max-width: 400px;
+  width: 100%;
+  height: 400px;
+  border-radius: 25px;
+  overflow: hidden;
+  background: transparent;
+  border: 1px solid #f1f1f1;
+  margin: 12px;
+}
+
+.flip-card-front {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gifs {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-filter: drop-shadow(17px -15px 9px rgba(34, 34, 34, 0.35));
+  filter: drop-shadow(17px -15px 9px rgba(34, 34, 34, 0.35));
+  transition: filter 0.45s ease, transform 0.45s ease, opacity 0.45s ease;
+}
+
+.flip-card:hover .gifs {
+  filter: drop-shadow(17px -15px 9px rgba(34, 34, 34, 0.28)) blur(4px);
+  -webkit-filter: drop-shadow(17px -15px 9px rgba(34, 34, 34, 0.28)) blur(4px);
+  transform: scale(1.02);
+}
+
+.flip-card-back {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0);
+  transition: opacity 0.6s ease, background-color 0.6s ease, transform 0.6s ease;
+  transform: translateY(8px);
+  border-radius: inherit;
+}
+
+.flip-card:hover .flip-card-back {
+  opacity: 1;
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.32);
+  transform: translateY(0);
+}
+
+.flip-card-back > * {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.45s ease 0.12s, transform 0.45s ease 0.12s;
+}
+
+.flip-card:hover .flip-card-back > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.flip-card-back .particle-canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+footer {
+  background-color: var(--ana-baslik-vurgu);
+  height: 300px;
+}
