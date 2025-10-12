@@ -2,19 +2,76 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Soléa – 100% natural fruit juices made from freshly squeezed fruits. Taste the perfect harmony of mulberry, orange, and lemon."
+    />
+    <meta
+      name="keywords"
+      content="Soléa, fruit juice, natural juice, mulberry juice, orange juice, lemonade, healthy drinks"
+    />
+    <meta name="author" content="Soléa Juices" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>Soléa</title>
+
+    <title>Soléa | Pure Taste of Nature</title>
   </head>
   <body>
-    <header class="header">
-      <a href="#" class="logo">Soléa</a>
+    <section>
+      <div class="modal-container" id="modal_container">
+        <div class="modal">
+          <div class="absolute-btn">
+            <button id="close">&times;</button>
+          </div>
+          <h2>Soléa</h2>
+
+          <div class="cart">
+            <input
+              class="cart-element"
+              placeholder="Enter Username"
+              id="user-name"
+              type="text"
+            />
+            <input
+              class="cart-element"
+              placeholder="Enter password"
+              id="user-password"
+              type="password"
+            />
+
+            <button class="cart-element" id="login">Login</button>
+            <p>
+              If you don't have an account,<a href="singup.html"> Sing Up.</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <header class="header" id="navbar">
+      <div class="header-logo">
+        <a href="#"
+          ><img
+            src="images/sola-amblem.png"
+            style="width: 50px; height: auto"
+            alt="Soléa Logo"
+        /></a>
+        <a href="#" class="logo">Soléa</a>
+      </div>
 
       <nav class="navbar">
         <a href="#">Home</a>
-        <a href="#">Product</a>
-        <a href="#">About</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
         <a href="#">Contact</a>
+        <button class="navbar-btn">
+          <a href="#"
+            ><img src="images/shopping-cart.svg" alt="shopping cart"
+          /></a>
+        </button>
+        <button class="navbar-btn" id="login-navbar">
+          <a href="#"><img src="images/log-in.svg" alt="log in" /></a>
+        </button>
       </nav>
     </header>
 
@@ -24,33 +81,98 @@
           <img
             class="cont-bottle"
             src="images/mulbery-hero.png"
-            alt="Mulbery Juice Bottle"
+            alt="Mulberry Juice Bottle"
+          />
+          <img
+            class="cont-leaves"
+            src="images/leaves.png"
+            alt="Green leaves around juice bottle"
           />
           <img
             id="lemon"
             class="cont-fruit"
             src="images/lemon-sacilma-3.png"
-            alt="lemon slices"
+            alt="Lemon slices"
           />
           <img
             id="orange"
             class="cont-fruit"
             src="images/orange-sacilma-2.png"
-            alt="orange slices"
+            alt="Orange slices"
           />
           <img
             id="mulbery"
             class="cont-fruit"
             src="images/mulbery-sacilma.png"
-            alt="black mulbery pieces"
+            alt="Black mulberry pieces"
+          />
+          <img
+            id="drop-1"
+            src="images/drop.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-2"
+            src="images/drop-2.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-3"
+            src="images/drop-3.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-4"
+            src="images/drop-4.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-5"
+            src="images/drop-4.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-6"
+            src="images/drop.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-7"
+            src="images/drop-2.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-8"
+            src="images/drop-3.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-9"
+            src="images/drop-4.png"
+            alt="Juice drop"
+            class="cont-drops"
+          />
+          <img
+            id="drop-10"
+            src="images/drop-4.png"
+            alt="Juice drop"
+            class="cont-drops"
           />
         </div>
 
         <div class="bottle-text">
           <h2>Freshly Squeezed Goodness</h2>
           <p>
-            Enjoy the perfect balance of black mulberry, lemon, and orange —
-            bottled with care.
+            Experience the perfect harmony of black mulberry, lemon, and orange
+            — bottled with pure care and sunshine.
           </p>
         </div>
       </div>
@@ -66,15 +188,15 @@
     </section>
 
     <section>
-      <div class="cards">
-        <h1>%100 Natural Fruit Juice</h1>
+      <div class="cards" id="products">
+        <h1>100% Natural Fruit Juices</h1>
         <div class="flip-cards">
           <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front" id="orange-bg">
                 <img
                   src="images/2.gif"
-                  alt="bottle gif"
+                  alt="Orange Juice Bottle Animation"
                   class="gifs"
                   style="width: 400px; height: 400px"
                 />
@@ -82,17 +204,18 @@
               <div class="flip-card-back">
                 <canvas class="particle-canvas"></canvas>
                 <h1>Orange Juice</h1>
-                <p>Architect & Engineer</p>
-                <p>We love that guy</p>
+                <p>Bright, zesty, and full of vitamin C.</p>
+                <p>Perfect for sunny mornings.</p>
               </div>
             </div>
           </div>
+
           <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front" id="mulbery-bg">
                 <img
                   src="images/1.gif"
-                  alt="bottle gif"
+                  alt="Mulberry Juice Bottle Animation"
                   class="gifs"
                   style="width: 400px; height: 400px"
                 />
@@ -100,17 +223,18 @@
               <div class="flip-card-back">
                 <canvas class="particle-canvas"></canvas>
                 <h1>Black Mulberry <br />Juice</h1>
-                <p>Architect & Engineer</p>
-                <p>We love that guy</p>
+                <p>Rich in antioxidants and naturally sweet.</p>
+                <p>Pure nature in every drop.</p>
               </div>
             </div>
           </div>
+
           <div class="flip-card">
             <div class="flip-card-inner">
               <div class="flip-card-front" id="lemon-bg">
                 <img
                   src="images/3.gif"
-                  alt="bottle gif"
+                  alt="Lemonade Bottle Animation"
                   class="gifs"
                   style="width: 400px; height: 400px"
                 />
@@ -118,15 +242,156 @@
               <div class="flip-card-back">
                 <canvas class="particle-canvas"></canvas>
                 <h1>Lemonade</h1>
-                <p>Architect & Engineer</p>
-                <p>We love that guy</p>
+                <p>Crisp and refreshing with a tangy twist.</p>
+                <p>Stay cool, stay fresh.</p>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <footer></footer>
+
+    <div class="marquee">
+      <div class="marquee__inner">
+        <div class="marquee-group">
+          <div class="marquee-bottle">
+            <img src="images/marquee-lemon.png" alt="" />
+            <p>| Soléa Lemonade |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-mulbery.png" alt="" />
+            <p>| Soléa Black Mulbery Juice |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-orange.png" alt="" />
+            <p>| Soléa Orange Juice |</p>
+          </div>
+        </div>
+
+        <div class="marquee-group">
+          <div class="marquee-bottle">
+            <img src="images/marquee-lemon.png" alt="" />
+            <p>| Soléa Lemonade |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-mulbery.png" alt="" />
+            <p>| Soléa Black Mulbery Juice |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-orange.png" alt="" />
+            <p>| Soléa Orange Juice |</p>
+          </div>
+        </div>
+
+        <div class="marquee-group">
+          <div class="marquee-bottle">
+            <img src="images/marquee-lemon.png" alt="" />
+            <p>| Soléa Lemonade |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-mulbery.png" alt="" />
+            <p>| Soléa Black Mulbery Juice |</p>
+          </div>
+          <div class="marquee-bottle">
+            <img src="images/marquee-orange.png" alt="" />
+            <p>| Soléa Orange Juice |</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="testimonials">
+      <div class="testimonials-header">
+        <h2>Real Stories of Freshness</h2>
+        <p>Little moments from people who love Soléa 🍃</p>
+      </div>
+
+      <div class="testimonial-cards">
+        <div class="testimonial-card">
+          <img src="images/woman-k.png" alt="Happy woman enjoying juice" />
+          <div class="testimonial-text">
+            <p>“Starting my day with Soléa feels like sunshine in a bottle!”</p>
+            <h4>- Emily, 26</h4>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="images/family.png" alt="Family enjoying juice together" />
+          <div class="testimonial-text">
+            <p>“Our family picnics are never complete without Soléa!”</p>
+            <h4>- The Anderson Family</h4>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="images/man-k.png" alt="Man drinking juice outdoors" />
+          <div class="testimonial-text">
+            <p>“The perfect refreshment after a morning run.”</p>
+            <h4>- Mark, 32</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-choose">
+      <div class="why-choose-container">
+        <div class="why-choose-container-child">
+          <img src="images/solea-natural.png" class="natural" alt="" />
+          <div class="why-choose-fruits">
+            <img
+              id="lemon-fruit"
+              class="why-fruit"
+              src="images/lemon-flower.png"
+              alt="lemon fruit"
+            />
+            <img
+              id="mulberry-fruit"
+              class="why-fruit"
+              src="images/mulbery-flower.png"
+              alt="mulberry fruit"
+            />
+            <img
+              id="orange-fruit"
+              class="why-fruit"
+              src="images/orange-flower.png"
+              alt="orange fruit"
+            />
+          </div>
+
+          <div class="why-choose-content">
+            <h2>Why Choose Our Healthy Drink ?</h2>
+            <input type="text" value="Pure Ingredients — 100% Natural Goodness " class="choose-content" disabled />
+            <input type="text" value="Crafted for Balance & Wellness" class="choose-content" disabled  />
+            <input type="text" value="Sustainability at Heart" class="choose-content" disabled />
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-luxury">
+      <div class="footer-inner">
+        <h2 class="brand">Soléa</h2>
+        <p class="tagline">Pure Taste of Nature</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/simmilay?igsh=dXJvbWx0Y283bmph"
+            ><img src="images/instagram.svg" alt=""
+          /></a>
+          <a href="https://www.linkedin.com/in/s%C4%B1la-ayas/"
+            ><img src="images/linkedin.svg" alt="linkedin"
+          /></a>
+          <a href="#"><img src="images/facebook.svg" alt="" /></a>
+        </div>
+        <div class="footer-links">
+          <a href="#">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About</a>
+          <a href="#">Contact</a>
+        </div>
+        <p class="copyright">© 2025 Soléa. Crafted with love & nature.</p>
+      </div>
+    </footer>
+
     <script src="app.js"></script>
   </body>
 </html>

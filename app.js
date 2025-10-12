@@ -1,24 +1,3 @@
-/* const flipCardFront = document.querySelectorAll(".flip-card-front");
-const flipCardBack = document.querySelectorAll(".flip-card-back");
-
-flipCardFront.forEach((element, index) => {
-  element.addEventListener("mouseover", () => {
-    console.log("hovered");
-    element.style.blur = "10px";
-    flipCardBack[index].style.opacity = "1";
-    flipCardBack[index].style.zIndex = "1000";
-    flippCardBack[index].style.transition =
-      "opacity 0.8s ease, transform 0.8s ease";
-    flipCardBack[index].style.transform = "scale(1.05)";
-    flipCardBack[index].style.opacity = "0";
-  });
-
-  element.addEventListener("mouseout", () => {
-    console.log("hovered out");
-    flipCardBack[index].style.blur = "0px";
-    flipCardBack[index].style.zIndex = "0";
-  });
-}); */
 
 function hoverOut() {
   flipCardFront.forEach((element) => {
@@ -98,4 +77,28 @@ document.querySelectorAll(".flip-card-back").forEach((back) => {
   if (back.textContent.includes("Lemonade")) color = "#fdd835";
 
   initParticles(canvas, color);
+});
+
+
+var prevScrollpos = window.pageYOffset;
+window.onscroll = function() {
+  var currentScrollPos = window.pageYOffset;
+  if (prevScrollpos > currentScrollPos) {
+    document.getElementById("navbar").style.top = "0";
+  } else {
+    document.getElementById("navbar").style.top = "-100px";
+  }
+  prevScrollpos = currentScrollPos;
+} 
+
+const open = document.getElementById("login-navbar");
+const modal_cantainer = document.getElementById("modal_container");
+const close = document.getElementById("close");
+
+open.addEventListener("click", function () {
+  modal_cantainer.classList.add("show");
+});
+
+close.addEventListener("click", function () {
+  modal_cantainer.classList.remove("show");
 });
